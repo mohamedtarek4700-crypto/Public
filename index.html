@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b35">
+  <meta name="description" content="اكتشف حضارة مصر القديمة: الفراعنة والأهرامات والمعابد والكتابة الهيروغليفية.">
+  <title>حضارة مصر 🇪🇬</title>
+  <style>
+    :root{--green:#173b35;--gold:#d8ad57;--sand:#f6f0e3;--ink:#25332e;--muted:#6b756f;--white:#fff}
+    *{box-sizing:border-box} body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--sand);color:var(--ink);line-height:1.8}
+    header{background:linear-gradient(130deg,#102d29,#24584b);color:white;padding:22px 6vw 48px;position:relative;overflow:hidden}
+    header:after{content:"𓂀 𓃭 𓆣 𓇳";position:absolute;left:4%;bottom:-14px;font-size:54px;color:#ffffff18;letter-spacing:10px}
+    nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+    .brand{font-size:21px;font-weight:bold;color:#f3d18b}.navlinks{display:flex;gap:16px;flex-wrap:wrap}
+    a{color:inherit;text-decoration:none}.navlinks a{font-size:14px;color:#f8f1e4}
+    .hero{max-width:850px;margin:48px auto 0;text-align:center}.eyebrow{color:#f0cc7e;font-size:14px}
+    h1{font-size:clamp(34px,7vw,58px);line-height:1.25;margin:10px 0}
+    .hero p{max-width:650px;margin:14px auto;color:#e9eee9;font-size:17px}
+    .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:24px}
+    .btn{border:0;border-radius:12px;padding:11px 20px;font-weight:bold;cursor:pointer;background:var(--gold);color:#1e302b}
+    .btn.secondary{background:transparent;border:1px solid #e9d5a5;color:white}
+    main{max-width:1100px;margin:-18px auto 0;padding:0 18px 50px;position:relative}
+    .searchbox{background:white;padding:14px;border-radius:16px;box-shadow:0 8px 25px #263b3015}
+    input{width:100%;padding:13px 15px;border:1px solid #ddd6c8;border-radius:10px;font:inherit;outline-color:var(--gold)}
+    .section-title{display:flex;align-items:center;gap:12px;margin:36px 0 15px}.section-title h2{margin:0;color:var(--green)}
+    .section-title span{height:2px;background:#d8bd83;flex:1}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    .card{background:white;border:1px solid #ece4d4;border-radius:17px;padding:20px;box-shadow:0 5px 18px #263b300b;transition:.2s}
+    .card:hover{transform:translateY(-3px);box-shadow:0 9px 22px #263b3018}
+    .symbol{font-size:38px}.card h3{color:var(--green);margin:5px 0}.card p{color:var(--muted);margin:4px 0 0}
+    .fact{background:#173b35;color:white;border-radius:18px;padding:24px;margin-top:26px}
+    .fact h2{color:#f1cd80;margin-top:0}.fact p{margin-bottom:0}
+    footer{text-align:center;padding:22px;color:#6b756f;font-size:13px}
+    .hidden{display:none}
+    @media(min-width:700px){header{padding-left:8vw;padding-right:8vw}}
+  </style>
+</head>
+<body>
+<header>
+  <nav>
+    <div class="brand">𓂀 حضارة مصر</div>
+    <div class="navlinks"><a href="#discover">اكتشف</a><a href="#facts">معلومات</a><a href="#about">عن التطبيق</a></div>
+  </nav>
+  <div class="hero">
+    <div class="eyebrow">رحلة عبر آلاف السنين</div>
+    <h1>اكتشف عظمة الحضارة المصرية</h1>
+    <p>من الأهرامات الشامخة إلى أسرار الكتابة الهيروغليفية، تعرّف على واحدة من أعرق حضارات العالم في رحلة ممتعة وسهلة.</p>
+    <div class="actions">
+      <a class="btn" href="#discover">ابدأ الاستكشاف</a>
+      <a class="btn secondary" href="#facts">هل تعلم؟</a>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="searchbox"><input id="search" type="search" placeholder="ابحث عن الأهرامات أو الفراعنة أو المعابد..." aria-label="ابحث في موضوعات الحضارة"></div>
+  <section id="discover">
+    <div class="section-title"><h2>أقسام الحضارة</h2><span></span></div>
+    <div class="grid" id="cards">
+      <article class="card" data-words="الأهرامات الجيزة خوفو خفرع منقرع"><div class="symbol">🔺</div><h3>الأهرامات</h3><p>تعرّف على أهرامات الجيزة وكيف أصبحت من أشهر آثار العالم.</p></article>
+      <article class="card" data-words="الفراعنة ملوك الملكة حتشبسوت رمسيس توت عنخ آمون"><div class="symbol">👑</div><h3>الفراعنة والملوك</h3><p>اكتشف قصص ملوك وملكات مصر القديمة وإنجازاتهم.</p></article>
+      <article class="card" data-words="المعابد الكرنك الأقصر أبو سمبل"><div class="symbol">🏛️</div><h3>المعابد</h3><p>شاهد روعة العمارة في معابد الكرنك والأقصر وأبو سمبل.</p></article>
+      <article class="card" data-words="الهيروغليفية الكتابة الرموز اللغة"><div class="symbol">𓂀</div><h3>الكتابة الهيروغليفية</h3><p>تعرّف على الرموز التي استخدمها المصريون القدماء في الكتابة.</p></article>
+      <article class="card" data-words="الحياة اليومية الطعام الملابس الزراعة النيل"><div class="symbol">🌾</div><h3>الحياة اليومية</h3><p>كيف عاش المصريون القدماء؟ تعرّف على الزراعة والطعام والحرف.</p></article>
+      <article class="card" data-words="الآثار المتاحف توت عنخ آمون كنوز"><div class="symbol">🏺</div><h3>الآثار والكنوز</h3><p>اكتشف القطع الأثرية التي تساعدنا على فهم تاريخ مصر.</p></article>
+    </div>
+    <p id="empty" class="hidden">لا توجد نتائج مطابقة. جرّب كلمة أخرى.</p>
+  </section>
+  <section id="facts" class="fact">
+    <h2>💡 هل تعلم؟</h2>
+    <p>استمر بناء الأهرامات والمعابد عبر عصور مختلفة من تاريخ مصر القديمة، وما زالت آثارها تساعد الباحثين على فهم حياة المصريين القدماء ومهاراتهم.</p>
+  </section>
+  <section id="about">
+    <div class="section-title"><h2>عن التطبيق</h2><span></span></div>
+    <article class="card"><p>«حضارة مصر» تجربة تعريفية مبسطة للتعرّف على تاريخ مصر القديمة وآثارها. صُمم التطبيق ليكون سهل الاستخدام على الهاتف والكمبيوتر.</p></article>
+  </section>
+</main>
+<footer>صُنع بحب للتاريخ المصري 🇪🇬 · حضارة مصر</footer>
+<script>
+  const search = document.getElementById('search');
+  const cards = [...document.querySelectorAll('.card[data-words]')];
+  const empty = document.getElementById('empty');
+  search.addEventListener('input', () => {
+    const q = search.value.trim().toLowerCase();
+    let shown = 0;
+    cards.forEach(card => {
+      const match = (card.innerText + ' ' + card.dataset.words).toLowerCase().includes(q);
+      card.classList.toggle('hidden', !match);
+      if (match) shown++;
+    });
+    empty.classList.toggle('hidden', shown !== 0);
+  });
+</script>
+</body>
+</html>
